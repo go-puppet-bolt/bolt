@@ -6,7 +6,7 @@ require (
 	github.com/go-puppet/puppet v0.0.0-20261117050859-ec57410dcbe2
 	github.com/go-remoteexec/transport v0.8.1
 	github.com/go-ruby-yaml/yaml v0.1.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
